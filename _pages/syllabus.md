@@ -20,7 +20,7 @@ info:
   course_end_date: "2021/12/10"
   course_description: "Introduction to the field of computer science. Topics include: methods for computational problem solving, algorithm development techniques, processes for development of new technologies, and programming projects of increasing complexity in a high-level language with emphasis on good programming style. The course also includes exposure to advanced topics in computer science such as graphics, human-computer interaction, and software engineering. Recommended for students in mathematics; business and economics; and the natural sciences. No prior computer programming experience is assumed. Offered every semester. Three hours of lecture and one hour of laboratory per week."
   welcome_message: "Welcome to CS173!  In this course, we will explore together the ways in which computing positively affects our lives and helps us to understand and to interact with the world around us.  We will learn to automate powerful functionality through the use of programming fundamentals.  We will connect these fundamentals to underlying theory of Mathematics and Computer Science, and learn to apply that theory for good."
-  issspecifictutoring: https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/
+  issspecifictutoring: https://web.archive.org/web/20220517164212/https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/
   class_meets_days:
     isM: true
     isT: true
@@ -89,7 +89,7 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="Nicoguaro / CC BY (https://creativecommons.org/licenses/by/4.0)" href="https://commons.wikimedia.org/wiki/File:Iris_dataset_scatterplot.svg"><img width="100%" style="display:block;"  alt="Iris dataset scatterplot" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Iris_dataset_scatterplot.svg/512px-Iris_dataset_scatterplot.svg.png"></a>
+            <a title="Nicoguaro / CC BY (https://creativecommons.org/licenses/by/4.0)" href="https://commons.wikimedia.org/wiki/File:Iris_dataset_scatterplot.svg"><img width="100%" style="display:block;"  alt="Iris dataset scatterplot" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Iris_dataset_scatterplot.svg/1280px-Iris_dataset_scatterplot.svg.png"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
             <img width="100%" style="display:block;" alt="TAP Class Diagram" src="https://www.billmongan.com/files/media/software-clusternav/clusternav.jpg">
@@ -135,15 +135,15 @@ instructors:
   - day: "M"
     starttime: "10:00 AM"
     endtime: "11:00 AM"
-    location: "<a href=\"https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/\">Pfahler Hall 102</a>" 
+    location: "<a href=\"https://web.archive.org/web/20220517164212/https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/\">Pfahler Hall 102</a>" 
   - day: "T"
     starttime: "7:00 PM"
     endtime: "8:00 PM"
-    location: "<a href=\"https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/\">Pfahler Hall 102</a>" 
+    location: "<a href=\"https://web.archive.org/web/20220517164212/https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/\">Pfahler Hall 102</a>" 
   - day: "R"
     starttime: "7:00 PM"
     endtime: "8:00 PM"
-    location: "<a href=\"https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/\">Pfahler Hall 102</a>"      
+    location: "<a href=\"https://web.archive.org/web/20220517164212/https://www.ursinus.edu/offices/institute-for-student-success/tutoring-services/computer-science-group-tutoring/\">Pfahler Hall 102</a>"      
   
 textbooks:
 - title: "Java for Everyone: Late Objects"
@@ -250,7 +250,7 @@ schedule:
   link: "Activities/DataTypes"
   readings:
   - rtitle: "Variables and Data Types"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-3-variables.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit1-Getting-Started/topic-1-3-variables.html"
   deliverables:
   - dtitle: "Programming Assignment: Warmup Due"    
     dlink: "Assignments/Warmup"  
@@ -270,13 +270,13 @@ schedule:
   - rtitle: "Beginner's Java Reference Manual"
     rlink: "https://www.tutorialspoint.com/java/java_quick_guide.htm"
   - rtitle: "Expressions and Assignment Statements"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-4-assignment.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit1-Getting-Started/topic-1-4-assignment.html"
 - week: "1"
   date: "1"
   title: "Lab: Kepler's Third Law"
   readings: 
   - rtitle: "Using the Math Class"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-9-Math.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-9-Math.html"  
   deliverables:
   - dtitle: "Lab: Kepler's Third Law Handed Out"    
     dlink: "Labs/Kepler"
@@ -291,7 +291,7 @@ schedule:
   title: "Expressions and Variables"       
   readings:
   - rtitle: "Compound Assignment Operators"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-5-shortcutoperators.html" 
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit1-Getting-Started/topic-1-5-shortcutoperators.html" 
   - rtitle: "Variables and Assignment Expressions"
     rlink: "Modules/Variables/Module"    
   deliverables:    
@@ -311,7 +311,7 @@ schedule:
   - rtitle: "Pac-Man Map 256 Glitch"
     rlink: "https://pacman.fandom.com/wiki/Map_256_Glitch"  
   - rtitle: "Casting and Ranges"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit1-Getting-Started/topic-1-6-casting.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit1-Getting-Started/topic-1-6-casting.html"  
   deliverables:
   - dtitle: "Programming Assignment: Intro to NetBeans Due"
     dlink: "Assignments/NetBeans"
@@ -367,7 +367,7 @@ schedule:
   - rtitle: "Ch. 3"
     rlink: false  
   - rtitle: "Boolean Expressions"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-1-booleans.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit3-If-Statements/topic-3-1-booleans.html"
   deliverables:
   - dtitle: "Exercise: Expressions Revisited"
     dlink: "./Modules/Expressions/Exercise2"    
@@ -379,9 +379,9 @@ schedule:
   link: "Activities/Conditionals"
   readings:
   - rtitle: "if Statements and Control Flow"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-2-ifs.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit3-If-Statements/topic-3-2-ifs.html"
   - rtitle: "Compound Boolean Expressions"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-5-compound-ifs.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit3-If-Statements/topic-3-5-compound-ifs.html"    
   deliverables:   
   - dtitle: "Exercise: Boolean Expressions"
     dlink: "./Modules/Boolean/Exercise"
@@ -407,11 +407,11 @@ schedule:
   title: "Conditionals"  
   readings:
   - rtitle: "if-else Statements"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-3-if-else.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit3-If-Statements/topic-3-3-if-else.html"  
   - rtitle: "else if Statements"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-4-else-ifs.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit3-If-Statements/topic-3-4-else-ifs.html"
   - rtitle: "DeMorgan's Laws"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-6-DeMorgan.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit3-If-Statements/topic-3-6-DeMorgan.html"
   deliverables:
   - dtitle: "Lab: Debugging Due"    
     dlink: "Labs/Debugging"     
@@ -429,7 +429,7 @@ schedule:
   - rtitle: "Ch. 5 (except 5.9)"
     rlink: false  
   - rtitle: "Calling Functions without Parameters"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-3-methods-no-params.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-3-methods-no-params.html"    
   - rtitle: "Adding Libraries to NetBeans Projects"
     rlink: "Modules/Library/Module"
   deliverables:
@@ -446,7 +446,7 @@ schedule:
   title: "Functions"
   readings:
   - rtitle: "Calling Functions with Parameters"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-4-methods-with-params.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-4-methods-with-params.html"
   deliverables:
   - dtitle: "Exercise: Writing and Calling Functions"
     dlink: "Modules/Functions/Module"  
@@ -474,7 +474,7 @@ schedule:
     rubricpath: "_pages/Labs/Conditionals/lab-tellastory.md"    
   readings:
   - rtitle: "Calling Functions that Return Values"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-5-methods-return.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-5-methods-return.html"
 - week: "4"
   date: "3"
   title: "Testing" 
@@ -497,7 +497,7 @@ schedule:
   - rtitle: "Ch. 2.5"
     rlink: false
   - rtitle: "Strings"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-6-strings.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-6-strings.html"  
   - rtitle: "Strings Review"
     rlink: "Modules/Strings/Module"  
   deliverables:
@@ -534,7 +534,7 @@ schedule:
   title: "Strings"
   readings:
   - rtitle: "String Methods"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-7-string-methods.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-7-string-methods.html"
   deliverables:
   - dtitle: "Exercise: Epplets - Selection - if/if-else puzzles"
     dlink: "Modules/Problets/Exercise"  
@@ -558,7 +558,7 @@ schedule:
   link: "Activities/Iteration/While"  
   readings:
   - rtitle: "Loops with Strings"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit4-Iteration/topic-4-3-strings-loops.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/topic-4-3-strings-loops.html"    
   deliverables:
   - dtitle: "Programming Assignment: Mini Crypto Handed Out"
     dlink: "Assignments/MiniCrypto"      
@@ -592,7 +592,7 @@ schedule:
   - rtitle: "Ch. 4"
     rlink: false  
   - rtitle: "for Loops"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit4-Iteration/topic-4-2-for-loops.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/topic-4-2-for-loops.html"  
   deliverables:
   - dtitle: "Exercise: Problets - Loops - for loop tracing"
     dlink: "Modules/Problets/Exercise"  
@@ -606,7 +606,7 @@ schedule:
   - rtitle: "Ch. 6.3-6.6"
     rlink: false   
   - rtitle: "while Loops"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit4-Iteration/topic-4-1-while-loops.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/topic-4-1-while-loops.html"  
   deliverables:
   - dtitle: "Exercise: Problets - Loops - while loop tracing"
     dlink: "Modules/Problets/Exercise"  
@@ -722,7 +722,7 @@ schedule:
   - rtitle: "Ch. 6.1"
     rlink: false 
   - rtitle: "Creating and Accessing Arrays"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit6-Arrays/topic-6-1-array-basics.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit6-Arrays/topic-6-1-array-basics.html"    
 - week: "9"
   date: "3"
   title: "Arrays"    
@@ -736,7 +736,7 @@ schedule:
     submission_types: "written"         
   readings:
   - rtitle: "Traversing Arrays"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit6-Arrays/topic-6-2-traversing-arrays.html"     
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit6-Arrays/topic-6-2-traversing-arrays.html"     
 - week: "10"
   date: "0"
   title: "The ArrayList and Generic/Template Data Structures"
@@ -745,11 +745,11 @@ schedule:
   - rtitle: "Ch. 6.8"
     rlink: false  
   - rtitle: "ArrayList Objects"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit7-ArrayList/topic-7-1-arraylist-basics.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit7-ArrayList/topic-7-1-arraylist-basics.html"  
   - rtitle: "ArrayList Methods"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit7-ArrayList/topic-7-2-arraylist-methods.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit7-ArrayList/topic-7-2-arraylist-methods.html"
   - rtitle: "ArrayList Iteration"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit7-ArrayList/topic-7-3-arraylist-loops.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit7-ArrayList/topic-7-3-arraylist-loops.html"    
   deliverables: 
   - dtitle: "Programming Assignment: DNA Mutations Due"
     dlink: "Assignments/DNAMutations" 
@@ -798,9 +798,9 @@ schedule:
   - rtitle: "Ch. 6.7"
     rlink: false
   - rtitle: "2D Arrays Part 1"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit8-2DArray/topic-8-1-2D-arrays-Day1.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit8-2DArray/topic-8-1-2D-arrays-Day1.html"
   - rtitle: "2D Arrays Part 2"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit8-2DArray/topic-8-1-2D-arrays-Day2.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit8-2DArray/topic-8-1-2D-arrays-Day2.html"
   deliverables:
   - dtitle: "Exercise: Four-in-a-Row"
     dlink: "Modules/FourInARow/Exercise"  
@@ -820,9 +820,9 @@ schedule:
     rubricpath: "_pages/Labs/Searching/lab-droplow.md"    
   readings:
   - rtitle: "Nested Loops"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit4-Iteration/topic-4-4-nested-loops.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/topic-4-4-nested-loops.html"
   - rtitle: "Loop Analysis"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit4-Iteration/topic-4-5-loop-analysis.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit4-Iteration/topic-4-5-loop-analysis.html"    
 - week: "11"
   date: "1"
   title: "Lab: Arrays"
@@ -845,9 +845,9 @@ schedule:
   link: "Activities/Arrays/Workshop"  
   readings:
   - rtitle: "Arrays Sample Free Response Question"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit8-2DArray/routeCipherA.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit8-2DArray/routeCipherA.html"    
   - rtitle: "2D Array Sample Free Response Question"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit6-Arrays/numberCubeB.html"       
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit6-Arrays/numberCubeB.html"       
   deliverables:
   - dtitle: "Exercise: Epplets - Loops - do-while loop puzzles"
     dlink: "Modules/Problets/Exercise"  
@@ -903,9 +903,9 @@ schedule:
   - rtitle: "Ch. 8"
     rlink: false  
   - rtitle: "Anatomy of a Java Class"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit5-Writing-Classes/topic-5-1-parts-of-class.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit5-Writing-Classes/topic-5-1-parts-of-class.html"
   - rtitle: "Wrapper Classes"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit2-Using-Objects/topic-2-8-IntegerDouble.html"   
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit2-Using-Objects/topic-2-8-IntegerDouble.html"   
 - week: "13"
   date: "1"
   title: "Lab: Code Review"
@@ -919,7 +919,7 @@ schedule:
   title: "Classes and Object Data Types"  
   readings:
   - rtitle: "Constructors"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit5-Writing-Classes/topic-5-2-writing-constructors.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit5-Writing-Classes/topic-5-2-writing-constructors.html"
   deliverables:
     - dtitle: "Programming Assignment: ASCII Art Due"
       dlink: "Assignments/ASCIIArt" 
@@ -934,11 +934,11 @@ schedule:
   title: "Classes and Object Data Types" 
   readings:
   - rtitle: "Accessors"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit5-Writing-Classes/topic-5-4-accessor-methods.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit5-Writing-Classes/topic-5-4-accessor-methods.html"
   - rtitle: "Mutators"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit5-Writing-Classes/topic-5-5-mutator-methods.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit5-Writing-Classes/topic-5-5-mutator-methods.html"
   - rtitle: "Static Variables and Methods"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit5-Writing-Classes/topic-5-7-static-vars-methods.html"    
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit5-Writing-Classes/topic-5-7-static-vars-methods.html"    
 - week: "14"
   date: "0"
   title: "Algorithms: Sorting"
@@ -954,11 +954,11 @@ schedule:
   - rtitle: "Sorting Module"
     rlink: "Modules/Sorting/Module"    
   - rtitle: "Interactive Demo of Insertion Sort"
-    rlink: "https://mhyfritz.com/blog/2014/09/22/interactive-insertion-sort/"    
+    rlink: "https://web.archive.org/web/20191118190346/https://mhyfritz.com/blog/2014/09/22/interactive-insertion-sort/"    
   - rtitle: "Search Algorithms"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit7-ArrayList/topic-7-5-searching.html"  
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit7-ArrayList/topic-7-5-searching.html"  
   - rtitle: "Sorting Algorithms"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit7-ArrayList/topic-7-6-sorting.html"     
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit7-ArrayList/topic-7-6-sorting.html"     
 - week: "14"
   date: "1"
   title: "Algorithms: Sorting" 
@@ -977,9 +977,9 @@ schedule:
   link: "Activities/Recursion"
   readings:
   - rtitle: "Recursion Part 1"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit10-Recursion/topic-10-1-recursion-day1.html"
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit10-Recursion/topic-10-1-recursion-day1.html"
   - rtitle: "Recursion Part 2"
-    rlink: "https://csawesome.runestone.academy/runestone/books/published/csawesome/Unit10-Recursion/topic-10-1-recursion-day2.html"   
+    rlink: "https://runestone.academy/ns/books/published/csawesome/Unit10-Recursion/topic-10-1-recursion-day2.html"   
   deliverables:
   - dtitle: "Programming Assignment: Iris Dataset Due"
     dlink: "Assignments/Iris"

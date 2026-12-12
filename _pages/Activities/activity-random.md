@@ -20,7 +20,7 @@ info:
         - You can use the <code>Math.max()</code> function, which accepts two numeric parameters and returns the largest of the two.  Using <code>Math.max()</code>, take your randomly generated <code>int</code>, and replace it with the value <code>1</code> if <code>1</code> is larger than your random number (if your random number is larger, choose that instead).
         - Write a function that generates a random number between <code>1</code> and <code>10</code> using the code you generated in the above questions.     
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/JavaFirstExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>         
+        (the embedded Repl.it example is no longer available)
 
   reflective_prompts:
     - How do you think a computer might generate a random number?  Why do you think we call them pseudorandom numbers?

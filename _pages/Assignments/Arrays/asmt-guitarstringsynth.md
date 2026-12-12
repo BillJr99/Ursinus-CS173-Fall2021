@@ -218,7 +218,7 @@ As with the square wave, there are more repetitions packed together over the sam
 </p>
 
 ## Main Programming Task: The Karplus-Strong Algorithm
-The square waves and sinusoids sound a bit dull and unrealistic (although a real clarinet does sound a bit [like a square wave](https://pages.mtu.edu/~suits/clarinet.html)). But it is possible to make a very realistic plucked guitar sound with a surprisingly simple algorithm known as the [Karplus-Strong Algorithm](https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis), which is the starting point for [all of the digital synthesizers](https://en.wikipedia.org/wiki/Digital_waveguide_synthesis) used in the 80s and beyond. Your job in this assignment will be to implement the Karplus-Strong algorithm in several stages by filling in three methods in `GuitarString.java`.
+The square waves and sinusoids sound a bit dull and unrealistic (although a real clarinet does sound a bit [like a square wave](https://web.archive.org/web/20230328114623/https://pages.mtu.edu/~suits/clarinet.html)). But it is possible to make a very realistic plucked guitar sound with a surprisingly simple algorithm known as the [Karplus-Strong Algorithm](https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis), which is the starting point for [all of the digital synthesizers](https://en.wikipedia.org/wiki/Digital_waveguide_synthesis) used in the 80s and beyond. Your job in this assignment will be to implement the Karplus-Strong algorithm in several stages by filling in three methods in `GuitarString.java`.
 
 ### Part 1: Getting the Period (25%)
 
@@ -364,5 +364,5 @@ playFile("HappyBirthday.txt");
 
 When you're done, write a README for your project, and save all your files, before exporting your project to ZIP.  In your README, answer any bolded questions presented on this page.  Here is a [video tutorial](../Modules/IDE/Module2) describing how to write a README for your project, and how to export it.  
 
-[^1]: Developed by [Prof. Chris Tralie](https://www.ursinus.edu/live/profiles/4502-christopher-j-tralie)
+[^1]: Developed by [Prof. Chris Tralie](https://web.archive.org/web/20231208200024/https://www.ursinus.edu/live/profiles/4502-christopher-j-tralie)
 [^2]: Adapted from [Princeton COS126 course](https://www.cs.princeton.edu/courses/archive/spring19/cos126/assignments/guitar-hero/)

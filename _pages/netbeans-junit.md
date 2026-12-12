@@ -7,11 +7,11 @@ excerpt: "CS173: Intro to Computer Science - Unit Testing with the NetBeans Soft
 ---
 # {{ page.title }}
 
-This guide has been adapted from [Professor Tralie](https://www.ursinus.edu/live/profiles/4502-christopher-tralie).
+This guide has been adapted from [Professor Tralie](https://ursinus-archive.livewhale.net/live/profiles/4502-christopher-tralie).
 
 ## Unit Testing
 
-Let's say we want to test the code method we provided in the [introduction](../NetBeans) article with [JUnit](https://netbeans.org/kb/docs/java/junit-intro.html).   You can follow the instructions in [that article](../NetBeans) to create the sample project in NetBeans.  Then, right click on the class file, then choose `Tools -> Create/Update tests` on the primary class of that project.
+Let's say we want to test the code method we provided in the [introduction](../NetBeans) article with [JUnit](https://netbeans.apache.org/tutorial/main/kb/docs/java/junit-intro/).   You can follow the instructions in [that article](../NetBeans) to create the sample project in NetBeans.  Then, right click on the class file, then choose `Tools -> Create/Update tests` on the primary class of that project.
 
 ![]({{ site.baseurl }}/images/netbeans/CreateUpdateTests.png)
 

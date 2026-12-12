@@ -9,7 +9,7 @@ info:
     - To be able to write a boolean expression using variables of various types
   models:
     - model: |
-        <a title="Teknad / CC BY-SA (https://creativecommons.org/licenses/by-sa/4.0)" href="https://commons.wikimedia.org/wiki/File:Demorganlaws.svg"><img width="256" alt="Demorganlaws" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Demorganlaws.svg/256px-Demorganlaws.svg.png"></a>
+        <a title="Teknad / CC BY-SA (https://creativecommons.org/licenses/by-sa/4.0)" href="https://commons.wikimedia.org/wiki/File:Demorganlaws.svg"><img width="256" alt="Demorganlaws" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Demorganlaws.svg/1280px-Demorganlaws.svg.png"></a>
         <br>
         <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
         <div style="width: 100%; display: table-row; background-color: black; color: white;">
@@ -89,7 +89,7 @@ info:
         - Write a program to compute <code>(!a && !b)</code> for two <code>boolean</code> variables, and then to compute the DeMorgan's Law version of that expression.  Try it with all four combinations of boolean variables (true/true, false/false, true/false, false/true), and print both results to verify that they are equivalent.
         - In the Venn diagram above, assign <code>a</code> to the left circle, and <code>b</code> to the right circle.  Fill in <code>!a || !b</code>.  Now fill in <code>!(a && b)</code>.  How do they differ?
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/JavaBooleanExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>        
+        (the embedded Repl.it example is no longer available)
   additional_reading:
     - link: https://runestone.academy/runestone/books/published/csawesome/Unit3-If-Statements/topic-3-1-booleans.html
       title: Booleans

@@ -7,7 +7,7 @@ excerpt: "CS173: Intro to Computer Science - NetBeans Software Environment"
 ---
 # {{ page.title }}
 
-This guide has been adapted from [Professor Tralie](https://www.ursinus.edu/live/profiles/4502-christopher-tralie).
+This guide has been adapted from [Professor Tralie](https://ursinus-archive.livewhale.net/live/profiles/4502-christopher-tralie).
 
 # Software Environment
 
@@ -29,7 +29,7 @@ Here are a few notes to help you:
 * It is fine to use the default location for NetBeans and the JDK.
 * Please contact me if you have any difficulty installing or running NetBeans.
 
-**NOTE:** You may also use [Eclipse](https://www.eclipse.org/downloads/packages/release/kepler/sr1/eclipse-ide-java-developers), [IntelliJ Idea](https://www.jetbrains.com/idea/download/), or the terminal (`javac` and `java`) if you are more comfortable with them, but the default option is Netbeans, and we will be working through examples in class and in labs with Netbeans.  Also, there is a [combined download of Java and NetBeans](https://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-3413139-esa.html) in a single installer.  You are welcome to use this, but it is an older version of the software, so things might look a little different from the examples in class.
+**NOTE:** You may also use [Eclipse](https://www.eclipse.org/downloads/packages/release/kepler/sr1/eclipse-ide-java-developers), [IntelliJ Idea](https://www.jetbrains.com/idea/download/), or the terminal (`javac` and `java`) if you are more comfortable with them, but the default option is Netbeans, and we will be working through examples in class and in labs with Netbeans.  Also, there is a [combined download of Java and NetBeans](https://web.archive.org/web/20210805222524/https://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-3413139-esa.html) in a single installer.  You are welcome to use this, but it is an older version of the software, so things might look a little different from the examples in class.
 
 # Instructions for Creating NetBeans Projects 
 <a name="newproject"></a>
@@ -63,7 +63,7 @@ We will use these tools later in the semester, so you can skip them the first ti
 
 Significant emphasis is placed upon [good coding style]({{ site.baseurl }}/Style-Guide) as we introduce the fundamental concepts of software development.  This is because it is so important to be able to read others' code easily.  Following a few guidelines will help all of us to write  consistent code in a way that does not hide the details of your approach in obscurity.  Even I must admit to forgetting the rationale behind complex code that I had written only a few weeks prior!  Had I followed these guidelines more closely, I would have saved so much time in the long run by not having to re-read, re-understand, and, sometimes, re-write my old code.  
 
-There is an added challenge in learning to code while simultaneously learning to code well, but practicing good habits is the key to learning those good habits.  To help you do this, there is a [plugin for NetBeans](http://plugins.netbeans.org/plugin/3413/checkstyle-beans) called [CheckStyle](https://www.sickboy.cz/checkstyle/).  The plugin will flag some common poor code styles just like it flags syntax errors and unused variables, to help you optimize your style as you write and to catch potential issues before you forget how your code works (this really does happen!).
+There is an added challenge in learning to code while simultaneously learning to code well, but practicing good habits is the key to learning those good habits.  To help you do this, there is a [plugin for NetBeans](https://web.archive.org/web/20210118073428/http://plugins.netbeans.org/plugin/3413/checkstyle-beans) called [CheckStyle](https://www.sickboy.cz/checkstyle/).  The plugin will flag some common poor code styles just like it flags syntax errors and unused variables, to help you optimize your style as you write and to catch potential issues before you forget how your code works (this really does happen!).
 
 You can direct NetBeans to automatically download this plugin.  In NetBeans, go to `Tools->Plugins` and click the `Settings` tab
 
@@ -98,4 +98,4 @@ If you want to export your whole project to a zip, go to `File->Export Project->
 Save your file with a `.zip` extension (that is, `MyProject.zip`).  You can click `Browse` on the export dialog to choose a location like your Desktop.
 
 # Apporto
-The NetBeans IDE software is also installed on Apporto, which can be reached from the cloud.  Here are [instructions](https://www.ursinus.edu/live/files/3550-apporto-instructionspdf) on how to access the software through Apporto.
+The NetBeans IDE software is also installed on Apporto, which can be reached from the cloud.  Here are [instructions](https://web.archive.org/web/20231210104200/https://www.ursinus.edu/live/files/3550-apporto-instructionspdf) on how to access the software through Apporto.

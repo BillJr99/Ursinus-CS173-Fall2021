@@ -23,7 +23,7 @@ info:
         }
         ]]></script> 
       embed: |
-        <iframe height="400px" width="100%" src="https://repl.it/@BillJr99/JavaFirstExample?lite=true" scrolling="no" frameborder="no" allowtransparency="true" allowfullscreen="true" sandbox="allow-forms allow-pointer-lock allow-popups allow-same-origin allow-scripts allow-modals"></iframe>
+        (the embedded Repl.it example is no longer available)
       questions: 
         - The excerpt from the above interview with Admiral Grace Hopper includes a quotation.  How can you print quotation marks to the screen without Java interpreting them as the end of your <code>String</code>?
         - Notice the use of <code>System.out.print</code> and <code>System.out.println</code>.  What's the difference between these two statements?
@@ -83,9 +83,9 @@ info:
       title: Introduction to Java
       
   additional_practice:
-    - link: https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq
+    - link: https://web.archive.org/web/20240914072457/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s10-Shaq
       title: Shaq
-    - link: https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes
+    - link: https://web.archive.org/web/20240914125855/https://practiceit.cs.washington.edu/problem/view/bjp5/chapter1/s15-printlnSlashes
       title: Printing Slashes
 
 tags:

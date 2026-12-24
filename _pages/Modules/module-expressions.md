@@ -11,4 +11,3 @@ info:
   
 ---
 
-(the embedded video is no longer available)

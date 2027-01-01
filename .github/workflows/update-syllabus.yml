@@ -1,36 +1,48 @@
 name: Update ical
 
 on:
-  push:
-    paths:
-      - "_pages/syllabus.md"
-      - "files/*.ics"
+  # The finished semester keeps its calendar: a rebuild with today's script drops the
+  # daily class entries, so run it by hand only when that is wanted. A pull request
+  # runs the script as a check and commits nothing.
+  workflow_dispatch:
   pull_request:
-    paths:
-      - "_pages/syllabus.md"
-      - "files/*.ics"
 
 jobs:
   update_ical:
     name: Update ical
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
-          python-version: 3.7
-      - name: Install uuid
-        run: pip install --upgrade uuid
-      - name: Install frontmatter
-        run: pip install --upgrade python-frontmatter        
-      - name: Install dateutil
-        run: pip install --upgrade python-dateutil         
-      - name: Build updated research output file
-        run: python syllabus2ical.py
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --upgrade python-frontmatter python-dateutil
+
+      - name: Build updated ical file
+        run: |
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 \
+            https://raw.githubusercontent.com/BillJr99/Ursinus-Boilerplate-Code/main/course/syllabus2ical.py \
+            -o "$RUNNER_TEMP/syllabus2ical.py"
+          python "$RUNNER_TEMP/syllabus2ical.py"
+
       - name: Commit new ical file
-        uses: stefanzweifel/git-auto-commit-action@v4
+        # Only a manual run against the published branch commits: on a pull request
+        # checkout lands on the merge ref in detached HEAD and the regenerated .ics
+        # would leave the tree dirty.
+        id: autocommit
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/gh-pages'
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           file_pattern: "files/*.ics"
-          commit_message: "Update ical from syllabus"
+          commit_message: "Update ical from syllabus [skip ci]"

@@ -2,17 +2,15 @@ name: Update ical
 
 on:
   # The finished semester keeps its calendar: a rebuild with today's script drops the
-  # daily class entries, so run it by hand only when that is wanted.
+  # daily class entries, so run it by hand only when that is wanted. A pull request
+  # runs the script as a check and commits nothing.
   workflow_dispatch:
+  pull_request:
 
 jobs:
   update_ical:
     name: Update ical
     runs-on: ubuntu-latest
-
-    if: >
-      github.actor != 'github-actions[bot]' &&
-      !contains(github.event.head_commit.message, '[skip ci]')
 
     permissions:
       contents: write
@@ -39,11 +37,11 @@ jobs:
           python "$RUNNER_TEMP/syllabus2ical.py"
 
       - name: Commit new ical file
-        # On a pull_request, checkout lands on the merge ref in detached HEAD and the
-        # regenerated .ics leaves the tree dirty, so the action's checkout of the head
-        # branch aborts. The commit only makes sense on a push to the real branch.
+        # Only a manual run against the published branch commits: on a pull request
+        # checkout lands on the merge ref in detached HEAD and the regenerated .ics
+        # would leave the tree dirty.
         id: autocommit
-        if: github.event_name == 'push' && github.ref == 'refs/heads/gh-pages'
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/gh-pages'
         uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           file_pattern: "files/*.ics"
